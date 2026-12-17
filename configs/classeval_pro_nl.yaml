@@ -1,0 +1,122 @@
+# Existing natural-language operators, unchanged parameters. Some call paid APIs.
+perturbators:
+  extra_space_among_words:
+    prob: 0.15
+  extra_space_inside_words:
+    prob: 0.15
+  repeated_words:
+    prob: 0.15
+  repeated_char:
+    prob: 0.15
+  char_deletion:
+    prob: 0.05
+  preposition_deletion:
+    prob: 0.15
+  determiner_deletion:
+    prob: 0.15
+  space_deletion:
+    prob: 0.15
+  keyboard_typo:
+    prob: 0.03
+  extra_capital_letter:
+    prob: 0.03
+  grammatical_person_variation:
+    prob: 0.35
+  active_and_passive_voice_variation:
+    prob: 0.35
+  word_class_variation:
+    prob: 0.35
+  synonym_substitution:
+    prob: 0.25
+  swap_adjacent_chars:
+    prob: 0.05
+  swap_adjacent_words:
+    prob: 0.05
+  rephrasing_sentence:
+    times: 1
+  declarative_to_interrogative: {}
+  c1:
+    keyboard_typo_prob: 0.015
+    extra_space_outside_words_prob: 0.075
+  c2:
+    keyboard_typo_prob: 0.015
+    repeated_char_prob: 0.075
+  c3:
+    keyboard_typo_prob: 0.015
+    char_deletion_prob: 0.025
+  recode_back_translation:
+    family: nlaugmenter
+    class_name: BackTranslation
+    max_attempts: 1
+    max_length: 1024
+    protect_quoted_literals: true
+  recode_keyboard_typo:
+    family: nlaugmenter
+    class_name: ButterFingersPerturbation
+    protect_quoted_literals: true
+  recode_change_char_case:
+    family: nlaugmenter
+    class_name: ChangeCharCase
+    protect_quoted_literals: true
+  recode_english_inflectional_variation:
+    family: nlaugmenter
+    class_name: EnglishInflectionalVariation
+    protect_quoted_literals: true
+  recode_swap_characters:
+    family: nlaugmenter
+    class_name: SwapCharactersPerturbation
+    protect_quoted_literals: true
+  recode_synonym_insertion:
+    family: nlaugmenter
+    class_name: SynonymInsertion
+    protect_quoted_literals: true
+  recode_synonym_substitution:
+    family: nlaugmenter
+    class_name: SynonymSubstitution
+    prob: 0.25
+    protect_quoted_literals: true
+    protected_terms:
+    - class
+    - object
+    - method
+    - function
+    - string
+    - list
+    - dictionary
+    - dict
+    - tuple
+    - set
+    - integer
+    - int
+    - float
+    - boolean
+    - bool
+    - None
+    - 'True'
+    - 'False'
+  recode_tense_past:
+    family: nlaugmenter
+    class_name: TenseTransformationPast
+    protect_quoted_literals: true
+  recode_tense_future:
+    family: nlaugmenter
+    class_name: TenseTransformationFuture
+    protect_quoted_literals: true
+  recode_whitespace:
+    family: nlaugmenter
+    class_name: WhitespacePerturbation
+    protect_quoted_literals: true
+  recode_func_rename_camel_case:
+    family: func_rename
+  recode_func_rename_keyboard_typo:
+    family: func_rename
+  recode_func_rename_swap_characters:
+    family: func_rename
+  recode_func_rename_change_char_case:
+    family: func_rename
+    prob: 0.35
+  recode_func_rename_inflectional_variation:
+    family: func_rename
+  recode_func_rename_synonym_substitution:
+    family: func_rename
+

@@ -1,0 +1,29 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "round_budget": 2,
+  "rounds": [
+    {
+      "round": 1,
+      "semantic_undeclared": 7,
+      "verdict": "gaps",
+      "undeclared_count": 8,
+      "stale_rows_count": 3
+    },
+    {
+      "round": 2,
+      "semantic_undeclared": 2,
+      "verdict": "gaps",
+      "undeclared_count": 3,
+      "stale_rows_count": 1
+    }
+  ],
+  "post_round_2": {
+    "fixes": [
+      "rename declared same-class dependency calls through peer instances",
+      "rename target-class callback attributes in prompt examples",
+      "declare protected_identifiers and changed_segments semantics"
+    ],
+    "verification": "executor-only after sweep budget exhausted"
+  }
+}

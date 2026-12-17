@@ -1,0 +1,27 @@
+dataset: classeval_pro
+experiment:
+  run_id: pro_demo
+  seed: 42
+  task_limit: 3
+paths:
+  class_eval_data: data/classeval_pro/raw/data.json
+  artifacts_dir: artifacts
+  perturbators_config: configs/classeval_pro_perturbators.yaml
+  nlperturbator_root: ${NLPERTURBATOR_ROOT}
+  nlaugmenter_root: ${NLAUGMENTER_ROOT}
+perturbation:
+  scopes: [class, method]
+generation:
+  model_env: CODE_LLM_MODEL
+  api_key_env: CODE_LLM_API_KEY
+  base_url_env: CODE_LLM_BASE_URL
+  temperature: 0
+  max_tokens: 16384
+  n_samples: 1
+  timeout_seconds: 600
+  max_retries: 0
+evaluation:
+  timeout_seconds: 20
+  python_executable: .venv/Scripts/python.exe
+metrics:
+  pass_at_k: [1]

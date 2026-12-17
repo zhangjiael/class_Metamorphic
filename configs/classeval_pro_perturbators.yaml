@@ -1,0 +1,8 @@
+# Free, deterministic adapter smoke test. Not an upstream experimental condition.
+perturbators:
+  pro_whitespace_smoke: {}
+# To use existing operators, copy their definitions from perturbators.yaml here.
+# Examples (require NLPERTURBATOR_ROOT in .env):
+#  extra_space_among_words: {prob: 0.15, max_attempts: 3}
+#  keyboard_typo: {prob: 0.03, max_attempts: 3}
+# Method-name transformations are explicitly rejected in this first migration.

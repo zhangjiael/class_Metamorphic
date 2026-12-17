@@ -1,0 +1,91 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="langchain-core" />
+          <option value="langchain-community" />
+          <option value="langchain-classic" />
+          <option value="langchain-text-splitters" />
+          <option value="langchain-experimental" />
+          <option value="jupyter" />
+          <option value="langchain-ollama" />
+          <option value="ollama" />
+          <option value="langgraph" />
+          <option value="langgraph-prebuilt" />
+          <option value="langgraph-checkpoint" />
+          <option value="langgraph-checkpoint-postgres" />
+          <option value="langgraph-sdk" />
+          <option value="mcp" />
+          <option value="fastmcp" />
+          <option value="langchain-mcp-adapters" />
+          <option value="openai" />
+          <option value="anthropic" />
+          <option value="langchain-openai" />
+          <option value="langchain-deepseek" />
+          <option value="langchain-anthropic" />
+          <option value="langchain-openrouter" />
+          <option value="openrouter" />
+          <option value="dashscope" />
+          <option value="tencentcloud-sdk-python" />
+          <option value="PyJWT" />
+          <option value="langchain-tavily" />
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="sse-starlette" />
+          <option value="httpx-sse" />
+          <option value="aiohttp" />
+          <option value="requests" />
+          <option value="websockets" />
+          <option value="watchfiles" />
+          <option value="python-dotenv" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="orjson" />
+          <option value="jsonschema" />
+          <option value="jsonref" />
+          <option value="dataclasses-json" />
+          <option value="loguru" />
+          <option value="rich" />
+          <option value="typer" />
+          <option value="click" />
+          <option value="tqdm" />
+          <option value="python-dateutil" />
+          <option value="pytz" />
+          <option value="pytest" />
+          <option value="pip" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStringConversionWithoutDunderMethodInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredTypes">
+        <list>
+          <option value="types.NoneType" />
+          <option value="_io.TextIOWrapper" />
+          <option value="str" />
+          <option value="int" />
+          <option value="float" />
+          <option value="complex" />
+          <option value="set" />
+          <option value="frozenset" />
+          <option value="bytes" />
+          <option value="bytearray" />
+          <option value="memoryview" />
+          <option value="slice" />
+          <option value="list" />
+          <option value="dict" />
+          <option value="bool" />
+          <option value="range" />
+          <option value="tuple" />
+          <option value="pathlib.PurePath" />
+          <option value="uuid.UUID" />
+          <option value="decimal.Decimal" />
+          <option value="fractions.Fraction" />
+          <option value="_typeshed.NoneType" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

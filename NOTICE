@@ -1,0 +1,14 @@
+ClassEval-Perturbator integrates, but does not redistribute by default, the
+ClassEval dataset/evaluator and NLPerturbator transformations.
+
+ClassEval:
+  https://github.com/FudanSELab/ClassEval
+  Code: MIT. Dataset: CC BY-NC 4.0.
+
+NLPerturbator:
+  https://github.com/iCSawyer/NLPerturbator
+  See the upstream repository for its license and attribution requirements.
+
+For reproducible experiments, record the exact upstream commits in every run
+manifest and do not expose ClassEval tests or reference solutions to the LLM.
+

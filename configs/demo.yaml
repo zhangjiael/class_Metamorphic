@@ -1,0 +1,40 @@
+experiment:
+  run_id: demo
+  seed: 42
+  # Start with 3. Set to null for all 100 ClassEval tasks.
+  task_limit: 3
+
+paths:
+  class_eval_data: data/classeval/raw/ClassEval_data.json
+  nlperturbator_root: ${NLPERTURBATOR_ROOT}
+  nlaugmenter_root: ${NLAUGMENTER_ROOT}
+  perturbators_config: configs/perturbators.yaml
+  artifacts_dir: artifacts
+
+perturbation:
+  names: all
+  protect_identifiers: true
+  protect_examples: true
+  max_identifier_attempts: 20
+  # Prevent accidental repeated paid calls for R1-based transformations.
+  llm_identifier_attempts: 1
+
+generation:
+  model_env: CODE_LLM_MODEL
+  api_key_env: CODE_LLM_API_KEY
+  base_url_env: CODE_LLM_BASE_URL
+  temperature: 0
+  max_tokens: 8192
+  n_samples: 1
+  timeout_seconds: 180
+  max_retries: 3
+
+evaluation:
+  timeout_seconds: 10
+  # This demo runner uses an isolated Python process, not a security sandbox.
+  # Run it inside the provided Docker image for untrusted model output.
+  python_executable: python
+
+metrics:
+  pass_at_k: [1]
+
